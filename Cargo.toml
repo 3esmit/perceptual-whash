@@ -4,6 +4,7 @@ version = "0.1.0"
 edition = "2021"
 rust-version = "1.90"
 description = "Rust implementation of the 64-bit ImageHash Haar wavelet hash."
+keywords = ["whash", "haar-wavelet", "imagehash", "image-hashing", "perceptual-hashing"]
 license = "AGPL-3.0-or-later"
 repository = "https://github.com/3esmit/rust-whash"
 
